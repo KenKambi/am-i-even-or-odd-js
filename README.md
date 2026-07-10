@@ -1,4 +1,4 @@
-# Am I Even Or Odd 🤔
+# Am I Even Or Odd 
 
 [![npm version](https://img.shields.io/npm/v/am-i-even-or-odd.svg)](https://www.npmjs.com/package/am-i-even-or-odd)
 [![CI](https://github.com/KenKambi/am-i-even-or-odd-js/actions/workflows/ci.yml/badge.svg)](https://github.com/KenKambi/am-i-even-or-odd-js/actions/workflows/ci.yml)
@@ -7,7 +7,7 @@
 A tiny library that answers one simple question: is your number even,
 or odd tho? The JavaScript sibling of the
 [Python package](https://pypi.org/project/am-i-even-or-odd/) of the
-same name, with camelCase function names to match JS conventions.
+same name.
 
 Yes, `n % 2 === 0` does the same thing. This package exists to be a
 small, clean, well-tested example of a properly packaged and

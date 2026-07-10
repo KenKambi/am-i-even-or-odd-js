@@ -1,6 +1,6 @@
 {
   "name": "am-i-even-or-odd",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A tiny library for checking whether numbers are even or odd.",
   "main": "src/index.js",
   "types": "src/index.d.ts",
@@ -45,7 +45,6 @@
   },
   "homepage": "https://github.com/KenKambi/am-i-even-or-odd-js#readme",
   "publishConfig": {
-    "access": "public",
-    "provenance": true
+    "access": "public"
   }
 }
