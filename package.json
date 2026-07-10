@@ -1,0 +1,51 @@
+{
+  "name": "am-i-even-or-odd",
+  "version": "0.1.0",
+  "description": "A tiny library for checking whether numbers are even or odd.",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "am-i-even-or-odd": "bin/cli.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "even",
+    "odd",
+    "math",
+    "parity",
+    "cli"
+  ],
+  "author": "Ken Kambi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KenKambi/am-i-even-or-odd-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KenKambi/am-i-even-or-odd-js/issues"
+  },
+  "homepage": "https://github.com/KenKambi/am-i-even-or-odd-js#readme",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
