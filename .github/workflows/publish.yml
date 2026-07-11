@@ -23,7 +23,7 @@ jobs:
       # Trusted publishing requires a recent npm CLI (v11.5.1+).
       # GitHub-hosted runners can lag behind, so pin to latest explicitly.
       - name: Update npm
-        run: npm install -g npm@latest
+        run: npm install -g npm@11
 
       - name: Install dependencies
         run: npm ci

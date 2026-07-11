@@ -5,6 +5,22 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.2.0]
+
+### Changed
+- updatad `publish.yml`. npm latest is not stable hence revert to a more stable version 11: name: Update npm
+                                run: npm install -g npm@11
+- updated `README.md`
+- updated `cli.js` fun lines
+
+
+## [0.1.1]
+
+### Removed
+- provenance in package.json since npm can just use `npm publish`
+
+
+
 ## [0.1.0] - Initial release
 
 ### Added

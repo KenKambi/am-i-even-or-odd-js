@@ -4,15 +4,9 @@
 [![CI](https://github.com/KenKambi/am-i-even-or-odd-js/actions/workflows/ci.yml/badge.svg)](https://github.com/KenKambi/am-i-even-or-odd-js/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/KenKambi/am-i-even-or-odd-js/blob/main/LICENSE)
 
-A tiny library that answers one simple question: is your number even,
-or odd tho? The JavaScript sibling of the
-[Python package](https://pypi.org/project/am-i-even-or-odd/) of the
-same name.
+Is your number even or odd tho? 
 
-Yes, `n % 2 === 0` does the same thing. This package exists to be a
-small, clean, well-tested example of a properly packaged and
-published npm library — works from both CommonJS and ESM, ships
-types, has a CLI, and has a sense of humor about it.
+Yes, `n % 2 === 0` does the same thing. 
 
 ## Installation
 
@@ -63,7 +57,7 @@ $ npx am-i-even-or-odd 42
 even
 
 $ npx am-i-even-or-odd 7 --fun
-7 is odd — it refuses to be split evenly, and honestly, respect.
+7 is is even! Kidding it's obviously ODD.
 ```
 
 `--fun` swaps the plain `even`/`odd` output for a random one-liner

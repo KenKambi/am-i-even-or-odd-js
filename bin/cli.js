@@ -4,17 +4,29 @@
 const { isItEvenTho } = require('../src/checker.js');
 
 const EVEN_FUN_LINES = [
-  '{n} is even. Balanced. Symmetrical. A number at peace with itself.',
-  '{n} is even — it could split into two equal teams with nobody left out.',
-  '{n} is even, which is to say: perfectly, uneventfully divisible by 2.',
-  '{n} is even. No drama here, just clean division.',
+  "{n} is even. We checked. Twice. Happy now!?",
+  "{n} is even. Forever will be",
+  "{n} is even. Obviously...",
+  "{n} is even. No plot twists today.",
+  "{n} is even. That's low-key satisfying.",
+  "{n} is even. As expected. Very demure.",
+  "{n} is odd! Kidding it's obviously EVEN.",
+  "{n} is even. It's literally divisible by 2. Be serious.",
+  "{n} is even Steven",
+  "{n} is even. Congratulations, I guess."
 ];
 
 const ODD_FUN_LINES = [
-  "{n} is odd. There's always one left over, and that one has main character energy.",
-  "{n} is odd — it refuses to be split evenly, and honestly, respect.",
-  '{n} is odd. Can\'t be paired up. A natural-born individualist.',
-  '{n} is odd, in both senses of the word.',
+  "{n} is odd. It really said 'I'm built different.'",
+  "{n} is odd. The remainder is literally one.",
+  "{n} is odd. We checked. Happy now?",
+  "{n} is odd. Not like the other numbers.",
+  "{n} is odd. Kinda looks so.",
+  "{n} is odd. Bro thinks he's special.",
+  "{n} is odd. We all saw this coming.",
+  "{n} is even! Kidding it's obviously ODD",
+  "{n} is odd. Congratulations, I guess.",
+  "{n} is odd. Kinda sus."
 ];
 
 function pickRandom(lines) {
