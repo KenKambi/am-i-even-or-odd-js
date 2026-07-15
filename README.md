@@ -2,6 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/am-i-even-or-odd.svg)](https://www.npmjs.com/package/am-i-even-or-odd)
 [![CI](https://github.com/KenKambi/am-i-even-or-odd-js/actions/workflows/ci.yml/badge.svg)](https://github.com/KenKambi/am-i-even-or-odd-js/actions/workflows/ci.yml)
+[![NPM Downloads](https://img.shields.io/npm/dt/am-i-even-or-odd.svg)](https://www.npmjs.com/package/am-i-even-or-odd)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/KenKambi/am-i-even-or-odd-js/blob/main/LICENSE)
 
 Is your number even or odd tho? 
@@ -34,7 +35,23 @@ console.log(isItEvenTho(4)); // true
 console.log(isItOddTho(5));  // true
 ```
 
-### Error handling
+## Command line
+
+Installing the package also gives you a CLI:
+
+```bash
+$ npx am-i-even-or-odd 42
+even
+
+$ npx am-i-even-or-odd 7 --fun
+7 is even! Kidding it's obviously ODD.
+```
+
+`--fun` swaps the plain `even`/`odd` output for a random one-liner
+with a bit more personality. Invalid input prints a usage error and
+exits with a non-zero status code, so it plays nice in scripts.
+
+## Error handling
 
 Only integers are accepted. Floats, strings, `null`, `undefined`,
 booleans, `NaN`, and numbers outside JavaScript's safe integer range
@@ -47,22 +64,6 @@ isItEvenTho(4.5);
 // values aren't supported to avoid ambiguity around what counts
 // as 'even' or 'odd'.
 ```
-
-## Command line
-
-Installing the package also gives you a CLI:
-
-```bash
-$ npx am-i-even-or-odd 42
-even
-
-$ npx am-i-even-or-odd 7 --fun
-7 is is even! Kidding it's obviously ODD.
-```
-
-`--fun` swaps the plain `even`/`odd` output for a random one-liner
-with a bit more personality. Invalid input prints a usage error and
-exits with a non-zero status code, so it plays nice in scripts.
 
 ## Development
 
